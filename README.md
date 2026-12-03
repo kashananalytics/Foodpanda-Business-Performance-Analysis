@@ -17,12 +17,12 @@ This Power BI report is organized into five analytical pages:
 ### 1. Overview
 KPIs: total revenue, profit margin, average order value, total orders, unique customers. Monthly revenue trend, revenue by category, country and payment method, and order fulfilment status.
 
-<img width="626" height="350" alt="Financial Insights" src="https://github.com/user-attachments/assets/78eb8caf-501c-47cc-97ca-79a043433e6c" />
+<img width="626" height="352" alt="Overview" src="https://github.com/user-attachments/assets/6a5271c1-04ea-4748-94dc-908f600e6ebb" />
 
 ### 2. Restaurant
 170 restaurants, 40 brands, 16 cuisines. Top 10 restaurants by revenue, category and cuisine performance, revenue versus rating.
 
-<img width="624" height="351" alt="Financial Analytics" src="https://github.com/user-attachments/assets/beda61f1-96f5-4903-ba26-40b1d6d10d21" />
+<img width="626" height="349" alt="Restaurant" src="https://github.com/user-attachments/assets/5b62790c-b956-485c-acfd-3760c19d1675" />
 
 ### 3. Delivery & Rider
 On-time delivery against a 75% target, delivery time trend, top riders by orders delivered, top delivery cities and rider ratings.
@@ -32,12 +32,12 @@ On-time delivery against a 75% target, delivery time trend, top riders by orders
 ### 4. Financial Analytics
 Gross revenue, gross profit, total cost, net revenue and discounts. Monthly revenue versus cost, cost trend, gross profit trend and revenue by category.
 
-<img width="626" height="349" alt="Restaurant" src="https://github.com/user-attachments/assets/5b62790c-b956-485c-acfd-3760c19d1675" />
+<img width="624" height="351" alt="Financial Analytics" src="https://github.com/user-attachments/assets/beda61f1-96f5-4903-ba26-40b1d6d10d21" />
 
 ### 5. Financial Insights
 Commission, discount rate, average profit and discount per order. Profit and discount by category, and monthly discount rate trend.
 
-<img width="626" height="352" alt="Overview" src="https://github.com/user-attachments/assets/6a5271c1-04ea-4748-94dc-908f600e6ebb" />
+<img width="626" height="350" alt="Financial Insights" src="https://github.com/user-attachments/assets/78eb8caf-501c-47cc-97ca-79a043433e6c" />
 
 
 ## Key dashboard metrics
