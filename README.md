@@ -87,11 +87,10 @@ The PBIX contains the report/model packaged for Power BI. The raw CSV is not inc
 
 ## Author
 
-**Kashan**  
-Aspiring Data Analyst | Power BI | Excel | SQL (Beginner)
+**Kashan Ahmed**  
+Data Analyst | Power BI | Excel | SQL (Beginner)
 
 - GitHub: `kashananalytics`
-- Portfolio: https://kashananalytics.github.io/Kashan.Ahmed.Portfolio.Web/
 
 ## Disclaimer
 
