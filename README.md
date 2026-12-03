@@ -12,6 +12,40 @@ This Power BI report is organized into five analytical pages:
 4. **Financial Analytics** — gross revenue, gross profit, total cost, Foodpanda net revenue, discounts, profit margin, monthly revenue versus cost, profit trend, and category revenue.
 5. **Financial Insights** — restaurant commission, discount rate, average profit and discount per order, category highlights, discount trends, and discount-versus-profit analysis.
 
+## 📊 Dashboard Pages
+
+### 1. Overview
+KPIs: total revenue, profit margin, average order value, total orders, unique customers. Monthly revenue trend, revenue by category, country and payment method, and order fulfilment status.
+
+![Overview](images/01-overview.png)
+
+### 2. Restaurant
+170 restaurants, 40 brands, 16 cuisines. Top 10 restaurants by revenue, category and cuisine performance, revenue versus rating.
+
+![Restaurant](images/02-restaurant.png)
+
+### 3. Delivery & Rider
+On-time delivery against a 75% target, delivery time trend, top riders by orders delivered, top delivery cities and rider ratings.
+
+![Delivery & Rider](images/03-delivery-rider.png)
+
+### 4. Financial Analytics
+Gross revenue, gross profit, total cost, net revenue and discounts. Monthly revenue versus cost, cost trend, gross profit trend and revenue by category.
+
+![Financial Analytics](images/04-financial-analytics.png)
+
+### 5. Financial Insights
+Commission, discount rate, average profit and discount per order. Profit and discount by category, and monthly discount rate trend.
+
+![Financial Insights](images/05-financial-insights.png)
+
+---<img width="626" height="350" alt="Financial Insights" src="https://github.com/user-attachments/assets/78eb8caf-501c-47cc-97ca-79a043433e6c" />
+<img width="624" height="351" alt="Financial Analytics" src="https://github.com/user-attachments/assets/beda61f1-96f5-4903-ba26-40b1d6d10d21" />
+<img width="627" height="351" alt="Delivery and Rider" src="https://github.com/user-attachments/assets/75705c78-8a74-494a-b124-276583bb4bae" />
+<img width="626" height="349" alt="Restaurant" src="https://github.com/user-attachments/assets/5b62790c-b956-485c-acfd-3760c19d1675" />
+<img width="626" height="352" alt="Overview" src="https://github.com/user-attachments/assets/6a5271c1-04ea-4748-94dc-908f600e6ebb" />
+
+
 ## Key dashboard metrics
 
 Values below are taken from the supplied dashboard snapshot and may change when slicers or filters are applied.
