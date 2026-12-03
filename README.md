@@ -37,15 +37,38 @@ Values below are taken from the supplied dashboard snapshot and may change when 
 | Total discounts | $3.96K |
 | Discount rate | 5.0% |
 
-## Business insights from the dashboard
+# Business Insights & Recommendations
 
-- **Delivery reliability is the clearest operational issue:** late deliveries account for 64.14% while on-time delivery is 35.86%. This suggests a need to investigate city-level delivery patterns, rider capacity, restaurant preparation delays, and peak-hour demand.
-- **Customer base and order volume:** 3,620 orders from 794 unique customers equates to approximately 4.56 orders per customer across the dataset period. This is a simple overall average, not a cohort-based retention measure.
-- **Profitability:** gross profit of $42.43K against gross revenue of $79.06K gives a displayed gross profit margin of about 53.7%. The margin should be interpreted using the project's specific gross profit and revenue definitions.
-- **Discount exposure:** total discounts are approximately $3.96K, with a displayed discount rate of 5.0%. Fast Food is shown as the leading category for both gross profit and discounts; this does not by itself prove discounts caused higher profit.
-- **Restaurant network:** the report covers 170 restaurants, 40 brands, and 16 cuisines. Average restaurant rating is shown as 4.01.
-- **Rider operations:** 181 riders are represented, with an average rider rating of 3.74. Rider-level order comparisons can help identify workload concentration, but should be considered alongside delivery time and customer outcomes.
+## 1. Delivery performance requires attention
+The dashboard reports 35.86% on-time delivery and 64.14% late delivery. Late delivery is therefore the most prominent operational issue in the current snapshot.
 
+**Recommended action:** prioritize the cities with the highest late-delivery rates, then investigate whether delays are associated with rider availability, restaurant preparation time, distance, or order peaks. Track on-time delivery weekly after interventions.
+
+## 2. Customer activity
+The report shows 3,620 orders and 794 unique customers. This is approximately 4.56 orders per customer over the full reporting period.
+
+**Recommended action:** segment customers into first-time and repeat customers, then analyze repeat purchase frequency and revenue contribution. A customer cohort view would make retention conclusions stronger.
+
+## 3. Profitability and revenue
+Gross revenue is $79.06K, gross profit is $42.43K, and gross profit margin is 53.7%.
+
+**Recommended action:** compare gross profit margin by restaurant category, city, and month. Investigate categories or periods with high revenue but weaker margins before increasing promotional spend.
+
+## 4. Discounts
+The dashboard shows $3.96K in discounts and a 5.0% discount rate. Fast Food is highlighted as the category with the highest discount total and the highest gross profit.
+
+**Recommended action:** measure incremental orders and contribution margin for discounted versus non-discounted orders. High discount totals alone do not establish that promotions are effective.
+
+## 5. Restaurant and rider network
+The dashboard reports 170 restaurants, 40 brands, 16 cuisines, and 181 riders. Average restaurant rating is 4.01 and average rider rating is 3.74.
+
+**Recommended action:** review low-rated restaurants and riders alongside order volume, delivery time, and complaint/refund outcomes. Avoid ranking performance on ratings alone.
+
+## Metric caveats
+- The $3.11 card labelled “Net Profit per Order” should be relabelled “Foodpanda Net Revenue per Order” if it is calculated as Foodpanda Net Revenue divided by order count.
+- Add “minutes” to the average delivery-time metric if the underlying field is measured in minutes.
+- Confirm whether delivery-time calculations exclude cancelled and refunded orders.
+- Treat all displayed figures as filter-dependent dashboard snapshot values.
 ## Important interpretation / QA note
 
 On the Financial Insights page, the card currently labelled **“Net Profit per Order”** displays **$3.11**. In the DAX design discussed during development, this calculation is Foodpanda Net Revenue divided by distinct orders. If that is still the formula, rename the card to **“Foodpanda Net Revenue per Order”**. It should not be called net profit unless operating expenses and all relevant costs have been deducted to calculate actual net profit.
@@ -96,35 +119,4 @@ Data Analyst | Power BI | Excel | SQL (Beginner)
 
 This is an independent portfolio analysis project. The findings reflect the data and metric definitions included in the supplied Power BI report and should not be treated as official Foodpanda company reporting.
 
-# Business Insights & Recommendations
 
-## 1. Delivery performance requires attention
-The dashboard reports 35.86% on-time delivery and 64.14% late delivery. Late delivery is therefore the most prominent operational issue in the current snapshot.
-
-**Recommended action:** prioritize the cities with the highest late-delivery rates, then investigate whether delays are associated with rider availability, restaurant preparation time, distance, or order peaks. Track on-time delivery weekly after interventions.
-
-## 2. Customer activity
-The report shows 3,620 orders and 794 unique customers. This is approximately 4.56 orders per customer over the full reporting period.
-
-**Recommended action:** segment customers into first-time and repeat customers, then analyze repeat purchase frequency and revenue contribution. A customer cohort view would make retention conclusions stronger.
-
-## 3. Profitability and revenue
-Gross revenue is $79.06K, gross profit is $42.43K, and gross profit margin is 53.7%.
-
-**Recommended action:** compare gross profit margin by restaurant category, city, and month. Investigate categories or periods with high revenue but weaker margins before increasing promotional spend.
-
-## 4. Discounts
-The dashboard shows $3.96K in discounts and a 5.0% discount rate. Fast Food is highlighted as the category with the highest discount total and the highest gross profit.
-
-**Recommended action:** measure incremental orders and contribution margin for discounted versus non-discounted orders. High discount totals alone do not establish that promotions are effective.
-
-## 5. Restaurant and rider network
-The dashboard reports 170 restaurants, 40 brands, 16 cuisines, and 181 riders. Average restaurant rating is 4.01 and average rider rating is 3.74.
-
-**Recommended action:** review low-rated restaurants and riders alongside order volume, delivery time, and complaint/refund outcomes. Avoid ranking performance on ratings alone.
-
-## Metric caveats
-- The $3.11 card labelled “Net Profit per Order” should be relabelled “Foodpanda Net Revenue per Order” if it is calculated as Foodpanda Net Revenue divided by order count.
-- Add “minutes” to the average delivery-time metric if the underlying field is measured in minutes.
-- Confirm whether delivery-time calculations exclude cancelled and refunded orders.
-- Treat all displayed figures as filter-dependent dashboard snapshot values.
