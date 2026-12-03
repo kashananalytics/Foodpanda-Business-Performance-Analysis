@@ -64,11 +64,6 @@ The dashboard reports 170 restaurants, 40 brands, 16 cuisines, and 181 riders. A
 
 **Recommended action:** review low-rated restaurants and riders alongside order volume, delivery time, and complaint/refund outcomes. Avoid ranking performance on ratings alone.
 
-## Metric caveats
-- The $3.11 card labelled “Net Profit per Order” should be relabelled “Foodpanda Net Revenue per Order” if it is calculated as Foodpanda Net Revenue divided by order count.
-- Add “minutes” to the average delivery-time metric if the underlying field is measured in minutes.
-- Confirm whether delivery-time calculations exclude cancelled and refunded orders.
-- Treat all displayed figures as filter-dependent dashboard snapshot values.
 ## Important interpretation / QA note
 
 On the Financial Insights page, the card currently labelled **“Net Profit per Order”** displays **$3.11**. In the DAX design discussed during development, this calculation is Foodpanda Net Revenue divided by distinct orders. If that is still the formula, rename the card to **“Foodpanda Net Revenue per Order”**. It should not be called net profit unless operating expenses and all relevant costs have been deducted to calculate actual net profit.
