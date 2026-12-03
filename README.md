@@ -17,7 +17,7 @@ This Power BI report is organized into five analytical pages:
 ### 1. Overview
 KPIs: total revenue, profit margin, average order value, total orders, unique customers. Monthly revenue trend, revenue by category, country and payment method, and order fulfilment status.
 
-![Overview](images/01-overview.png)
+(images/01-overview.png)
 <img width="626" height="350" alt="Financial Insights" src="https://github.com/user-attachments/assets/78eb8caf-501c-47cc-97ca-79a043433e6c" />
 
 ### 2. Restaurant
