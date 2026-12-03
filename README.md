@@ -95,3 +95,36 @@ Data Analyst | Power BI | Excel | SQL (Beginner)
 ## Disclaimer
 
 This is an independent portfolio analysis project. The findings reflect the data and metric definitions included in the supplied Power BI report and should not be treated as official Foodpanda company reporting.
+
+# Business Insights & Recommendations
+
+## 1. Delivery performance requires attention
+The dashboard reports 35.86% on-time delivery and 64.14% late delivery. Late delivery is therefore the most prominent operational issue in the current snapshot.
+
+**Recommended action:** prioritize the cities with the highest late-delivery rates, then investigate whether delays are associated with rider availability, restaurant preparation time, distance, or order peaks. Track on-time delivery weekly after interventions.
+
+## 2. Customer activity
+The report shows 3,620 orders and 794 unique customers. This is approximately 4.56 orders per customer over the full reporting period.
+
+**Recommended action:** segment customers into first-time and repeat customers, then analyze repeat purchase frequency and revenue contribution. A customer cohort view would make retention conclusions stronger.
+
+## 3. Profitability and revenue
+Gross revenue is $79.06K, gross profit is $42.43K, and gross profit margin is 53.7%.
+
+**Recommended action:** compare gross profit margin by restaurant category, city, and month. Investigate categories or periods with high revenue but weaker margins before increasing promotional spend.
+
+## 4. Discounts
+The dashboard shows $3.96K in discounts and a 5.0% discount rate. Fast Food is highlighted as the category with the highest discount total and the highest gross profit.
+
+**Recommended action:** measure incremental orders and contribution margin for discounted versus non-discounted orders. High discount totals alone do not establish that promotions are effective.
+
+## 5. Restaurant and rider network
+The dashboard reports 170 restaurants, 40 brands, 16 cuisines, and 181 riders. Average restaurant rating is 4.01 and average rider rating is 3.74.
+
+**Recommended action:** review low-rated restaurants and riders alongside order volume, delivery time, and complaint/refund outcomes. Avoid ranking performance on ratings alone.
+
+## Metric caveats
+- The $3.11 card labelled “Net Profit per Order” should be relabelled “Foodpanda Net Revenue per Order” if it is calculated as Foodpanda Net Revenue divided by order count.
+- Add “minutes” to the average delivery-time metric if the underlying field is measured in minutes.
+- Confirm whether delivery-time calculations exclude cancelled and refunded orders.
+- Treat all displayed figures as filter-dependent dashboard snapshot values.
